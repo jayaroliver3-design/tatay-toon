@@ -1,0 +1,3 @@
+{
+  "install": "command -v ffmpeg >/dev/null || (sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg) && python -m pip install -q --disable-pip-version-check numpy Pillow opencv-python-headless && cd tools && npm ci --no-audit --no-fund --loglevel=error && npx playwright install chromium"
+}
